@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imtiyaj Bin Islam | Creative Portfolio</title>
+    <meta name="description"
+        content="Official portfolio of Imtiyaj Bin Islam. Computer Science Professional & UI Designer.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="mesh-bg">
+        <div class="mesh-blob"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header-glass fixed w-full top-0 z-50 flex justify-between items-center">
+        <div class="logo-container">
+            <a href="#">
+                <img src="iamges/cropped-cropped-bxi_imtiyaj.png" alt="Logo"
+                    class="h-14 md:h-16 w-auto opacity-80 hover:opacity-100 transition">
+            </a>
+        </div>
+        <nav class="hidden lg:flex gap-12 text-[11px] font-black uppercase tracking-[0.3em] text-gray-500">
+            <a href="#projects" class="hover:text-white transition">Projects</a>
+            <a href="#skills" class="hover:text-white transition">Expertise</a>
+        </nav>
+        <a href="mailto:imtiyajbinislam@gmail.com" class="btn-talk">
+            LET'S CONNECT
+        </a>
+    </header>
+
+    <!-- Hero -->
+    <section class="min-h-screen flex flex-col lg:flex-row items-center justify-between px-8 md:px-24 pt-32 gap-16">
+        <div class="flex-1">
+            <p class="reveal text-blue-500 font-black tracking-[0.5em] text-[10px] mb-8 uppercase">Computer Science
+                Professional</p>
+            <h1 class="reveal hero-name">
+                IMTIYAJ<br>
+                <span class="text-gradient">BIN ISLAM.</span>
+            </h1>
+            <div class="reveal max-w-xl mt-8">
+                <p class="text-gray-400 text-lg md:text-xl font-light leading-relaxed">
+                    Focused on building <span class="text-white font-medium">high-performance</span> digital experiences
+                    with a focus on minimalist design and functional beauty.
+                </p>
+                <div class="flex gap-6 mt-12">
+                    <a href="https://github.com/imtiyajbxi" target="_blank"
+                        class="text-white hover:text-blue-400 transition text-2xl"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/imtiyajbxi/" target="_blank"
+                        class="text-white hover:text-blue-400 transition text-2xl"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://www.facebook.com/imtiyajbxi.99/" target="_blank"
+                        class="text-white hover:text-blue-400 transition text-2xl"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="reveal flex-1 flex justify-center items-center">
+            <div class="hero-image-wrapper">
+                <div class="hero-image-glow"></div>
+                <div class="hero-image-frame">
+                    <img src="iamges/476643926_3931819427097170_4835976542468080562_n.jpg" alt="Imtiyaj Bin Islam">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-32 px-8 md:px-24">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-6">
+            <h2 class="reveal text-4xl md:text-6xl font-black text-white">PROJECTS<span class="text-blue-600">.</span>
+            </h2>
+            <a href="https://github.com/imtiyajbxi?tab=repositories" target="_blank" class="btn-github">
+                <i class="fab fa-github mr-2"></i> View All on GitHub
+            </a>
+        </div>
+        <div class="grid grid-cols-1 gap-12">
+            <div class="reveal project-card p-12 group cursor-pointer max-w-2xl mx-auto w-full text-center"
+                onclick="window.open('https://github.com/imtiyajbxi?tab=repositories', '_blank')">
+                <div class="mb-10 opacity-40 group-hover:opacity-100 transition duration-500 flex justify-center">
+                    <i class="fab fa-github text-6xl text-blue-500"></i>
+                </div>
+                <h3 class="text-3xl md:text-4xl font-black text-white mb-6">View All Projects</h3>
+                <p class="text-gray-500 text-lg mb-10 leading-relaxed">Explore my full range of work, including
+                    open-source contributions, experimental UIs, and deep-tech explorations.</p>
+                <div
+                    class="flex items-center justify-center text-[10px] font-black tracking-widest text-blue-500 uppercase">
+                    EXPLORE ON GITHUB <i
+                        class="fas fa-arrow-right ml-3 group-hover:translate-x-3 transition-transform"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise -->
+    <section id="skills" class="py-32 px-8 md:px-24 bg-white/[0.01]">
+        <h2 class="reveal text-4xl md:text-6xl font-black mb-20 text-white">EXPERTISE<span
+                class="text-blue-600">.</span></h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div class="reveal skill-card p-8 flex flex-col items-center justify-center gap-4">
+                <i class="fab fa-react text-3xl text-blue-400"></i>
+                <span class="text-[10px] font-black tracking-widest text-gray-500 uppercase">React JS</span>
+            </div>
+            <div class="reveal skill-card p-8 flex flex-col items-center justify-center gap-4">
+                <i class="fab fa-js text-3xl text-yellow-400"></i>
+                <span class="text-[10px] font-black tracking-widest text-gray-500 uppercase">JavaScript</span>
+            </div>
+            <div class="reveal skill-card p-8 flex flex-col items-center justify-center gap-4">
+                <i class="fab fa-node-js text-3xl text-green-500"></i>
+                <span class="text-[10px] font-black tracking-widest text-gray-500 uppercase">Node JS</span>
+            </div>
+            <div class="reveal skill-card p-8 flex flex-col items-center justify-center gap-4">
+                <i class="fab fa-figma text-3xl text-purple-500"></i>
+                <span class="text-[10px] font-black tracking-widest text-gray-500 uppercase">UI Design</span>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="py-32 px-8 md:px-24 border-t border-white/5">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-12">
+            <div class="text-center md:text-left">
+                <p class="text-[10px] font-black tracking-[0.5em] text-gray-600 mb-4 uppercase">Direct Contact</p>
+                <a href="mailto:imtiyajbinislam@gmail.com"
+                    class="text-2xl md:text-4xl font-black text-white hover:text-blue-500 transition">
+                    imtiyajbinislam@gmail.com
+                </a>
+            </div>
+            <div class="flex justify-center gap-8 mt-20">
+                <a href="https://www.linkedin.com/in/imtiyajbxi/" target="_blank"
+                    class="text-gray-600 hover:text-white transition"><i class="fab fa-linkedin text-xl"></i></a>
+                <a href="https://github.com/imtiyajbxi" target="_blank"
+                    class="text-gray-600 hover:text-white transition"><i class="fab fa-github text-xl"></i></a>
+                <a href="https://www.facebook.com/imtiyajbxi.99/" target="_blank"
+                    class="text-gray-600 hover:text-white transition"><i class="fab fa-facebook text-xl"></i></a>
+            </div>
+        </div>
+        <p class="text-center text-gray-700 text-[10px] font-black tracking-widest mt-32 uppercase">© 2026 Imtiyaj Bin
+            Islam. All rights reserved.</p>
+    </footer>
+    <script>
+        // Scroll Animation
+        const reveal = () => {
+            const reveals = document.querySelectorAll('.reveal');
+            reveals.forEach(el => {
+                const windowHeight = window.innerHeight;
+                const elementTop = el.getBoundingClientRect().top;
+                const elementVisible = 100;
+                if (elementTop < windowHeight - elementVisible) {
+                    el.classList.add('active');
+                }
+            });
+        }
+        window.addEventListener('scroll', reveal);
+        window.addEventListener('load', reveal);
+
+        // Header Scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('.header-glass');
+            if (window.scrollY > 50) header.classList.add('scrolled');
+            else header.classList.remove('scrolled');
+        });
+
+
+    </script>
+</body>
+
+</html>
